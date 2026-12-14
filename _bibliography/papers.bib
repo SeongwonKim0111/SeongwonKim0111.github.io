@@ -17,6 +17,22 @@
 %   bibtex_show - true 설정 시 BibTeX 버튼 표시
 % ============================================================
 
+@article{lee2026fpaim,
+  abbr={RA-L},
+  bibtex_show={true},
+  title={FP-AIM: Floorplan-Aware Alignment and Implicit Mapping for Sparse-Ranging Micro-Quadrotors},
+  author={Lee*, Jeongeon and Kim*, Seongwon and Kim†, Pyojin and Joo†, Kyungdon},
+  journal={IEEE Robotics and Automation Letters (RA-L)},
+  year={2026},
+  note={Accepted for publication},
+  annotation={* Equal contribution<br>† Corresponding authors},
+  abstract={Micro-quadrotors are well suited for 3D mapping in confined indoor environments, but strict payload constraints often restrict onboard perception to sparse range sensing and lightweight local odometry, leaving limited geometric evidence for structurally consistent reconstruction. Architectural floorplans can supplement these observations with global structural information, but exploiting this information for online mapping requires aligning the local odometry frame to the floorplan and incorporating scene geometry absent from it. We propose FP-AIM, a two-stage framework that uses a 3D floorplan as a shared structural reference for global alignment and continual implicit mapping. The first stage estimates the local-to-world transform using a particle filter and a 2D floorplan-derived signed distance field (SDF), with candidate verification over subsequent motion to reduce false convergence. The second stage initializes a continuous 3D SDF from the floorplan and refines it online through conflict-aware hybrid supervision, preserving floorplan-consistent structure while incorporating measurement-supported local geometry. In simulation, FP-AIM achieves an 85.19\% global alignment success rate using four horizontal beams and improves reconstruction quality over measurement-only mapping baselines. Four real-world sequences, one using onboard odometry aided by the Flow deck and three using ARKit odometry, qualitatively demonstrate the reconstruction of room-scale structures and observed local geometry.},
+  pdf={lee2026ral.pdf},
+  website={https://fp-aim.github.io/},
+  preview={lee2026ral.png},
+  selected={true},
+}
+
 @inproceedings{kim2026bridging,
   abbr={IROS SRW},
   bibtex_show={true},
